@@ -1,6 +1,6 @@
 ```bat
-yielx ~/$ whoami
-Abdul Rehman / yielx
+yiel ~/$ whoami
+Abdul Rehman / yiel
 Cybersecurity • Pentesting • CTFs • Bugs Hunting • Wanna be a hacker.
 ```
 ---
@@ -12,7 +12,7 @@ Cybersecurity • Pentesting • CTFs • Bugs Hunting • Wanna be a hacker.
 <td>   
   
 ```bash 
-yielx@arch ~
+yiel@arch ~
 -----------------------------
 Role : Cybersecurity & CS Student
 Focus : Bug Hunting, Web Security, CTFs
