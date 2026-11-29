@@ -1,6 +1,6 @@
 ```bat
 yiel ~/$ whoami
-Abdul Rehman / yiel
+yiel
 Cybersecurity • Pentesting • CTFs • Bugs Hunting • Wanna be a hacker.
 ```
 ---
